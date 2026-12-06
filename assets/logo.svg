@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <path d="M32 60C18 48 8 34 8 22 8 11 18 4 32 4s24 7 24 18c0 12-10 26-24 38z" fill="#2fa37a"/>
+  <path d="M32 54C21 44 14 33 14 23c0-8 7-13 18-13s18 5 18 13c0 10-7 21-18 31z" fill="none" stroke="#06140e" stroke-width="1.5" opacity=".35"/>
+  <text x="32" y="33" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="700" fill="#06140e">ht</text>
+</svg>
