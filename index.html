@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Human Taste for Spotify</title>
+  <meta name="description" content="A playlist recommender that learns your taste from your own ratings.">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="./">
+      <img src="assets/logo.svg" alt="" width="34" height="34">
+      <span><b>Human Taste</b> <small>for Spotify</small></span>
+    </a>
+    <div class="top-right">
+      <div id="user"></div>
+      <button class="btn ghost sm" id="btn-settings" title="Settings">Settings</button>
+    </div>
+  </header>
+
+  <main id="main"></main>
+
+  <footer class="foot">
+    <a href="https://www.spotify.com" target="_blank" rel="noopener" class="attr">
+      <span class="muted sm">Track data and artwork from</span>
+      <img src="assets/spotify-logo-white.png" alt="Spotify" onerror="this.replaceWith(Object.assign(document.createElement('b'),{textContent:'Spotify'}))">
+    </a>
+    <span class="muted sm">Not affiliated with or endorsed by Spotify.</span>
+  </footer>
+
+  <div id="toasts"></div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

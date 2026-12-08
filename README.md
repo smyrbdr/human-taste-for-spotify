@@ -9,7 +9,7 @@ This is the successor of my 2022 notebooks, [make-your-own-Spotify-playlist-of-p
 ## How it works
 
 1. **Rate** – score each track for fit and add reason tags or a short note.
-2. **Taste profile** – Claude turns ratings and reasons into a short written profile. You can edit it; recommendations follow this text.
+2. **Taste profile** – Claude (through a chat or the API) turns ratings and reasons into a short written profile. You can edit it; recommendations follow this text.
 3. **Candidates** – higher-rated tracks act as seeds and get proportionally more candidates. Sources: Claude, and optionally Last.fm similar tracks. About 15% are "exploration" picks.
 4. **Verification** – every candidate must be found on Spotify, otherwise it is dropped.
 5. **Ranking** – two scores are combined with an adjustable weight:
@@ -28,7 +28,11 @@ Optional filters skip tracks that are already in your Liked Songs, recently play
 1. Create an app at [developer.spotify.com](https://developer.spotify.com/dashboard) (Web API). Development mode requires the app owner to have Spotify Premium and allows up to five authorised users.
 2. In the app settings add the redirect URI shown on the setup screen, e.g. `https://<user>.github.io/human-taste-for-spotify/`.
 3. Open the page, enter the app's **Client ID** (not secret; login uses PKCE in the browser, no client secret is needed).
-4. Enter a **Claude API key** from [console.anthropic.com](https://console.anthropic.com). Optional: a **Last.fm API key** for similar tracks and tags.
+4. Choose how to reach Claude:
+   - **Copy and paste (default, no API key):** at each Claude step the app shows a ready prompt; paste it into a normal Claude chat and paste the answer back. A round takes about four pastes.
+   - **API key:** enter a key from [console.anthropic.com](https://console.anthropic.com) and every step runs automatically.
+
+   Optional: a **Last.fm API key** for similar tracks and tags.
 5. Download the official Spotify logos from the [Spotify design guidelines](https://developer.spotify.com/documentation/design) and save them as `assets/spotify-logo-green.png` and `assets/spotify-logo-white.png`. They are used only for attribution and the login button.
 
 To run locally, serve the folder over `http://127.0.0.1:<port>/` and add that address as a redirect URI.
